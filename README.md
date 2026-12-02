@@ -1,33 +1,30 @@
-### Hi there, I'm Hachievers 👋
+## Adekunle Fatai Adeoye
 
-## 🔗 Links
-[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://github.com/Hachievers)
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adekunle-adeoye/)
-[![twitter](https://img.shields.io/badge/twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/AdeoyeAdekunle_)
+I work on mathematical and statistical modeling of infectious diseases: short-term outbreak forecasting, vaccination coverage and outbreak risk, and trends in antibiotic use.
 
+- M.S. in Mathematics (Biostatistics concentration), Georgia State University, 2025
+- B.Sc. Ed. in Mathematics, First Class Honours, Obafemi Awolowo University (Adeyemi College of Education)
+- Contact: [adeoyeadekunle608@gmail.com](mailto:adeoyeadekunle608@gmail.com)
+- ORCID: [0009-0006-6442-2992](https://orcid.org/0009-0006-6442-2992)
+- LinkedIn: [adekunle-adeoye](https://www.linkedin.com/in/adekunle-adeoye/)
 
- 
-**I am a **first-class Mathematics graduate**, **Data Analyst, and Cloud Enthusiast** passionate about building **scalable, cloud-native, and data-driven solutions**. I leverage **AWS, DevOps, and Data analytics** to solve real-world problems.**
+### Current work
 
-**Here's a quick summary about me:**
+| Repository | What it is |
+|---|---|
+| [flusight-growthmodels](https://github.com/Hachievers/flusight-growthmodels) | Forecasting models for weekly U.S. influenza hospital admissions, built for the CDC FluSight Forecast Hub (2026–27 season): a gradient-boosted quantile regression model and a growth-model ensemble, with retrospective evaluation code |
+| [measles-vaccination-risk](https://github.com/Hachievers/measles-vaccination-risk) | Models linking MMR vaccination coverage to measles outbreak risk and size (in development) |
+| [flu-vaccination-antibiotics](https://github.com/Hachievers/flu-vaccination-antibiotics) | State-level analysis of CDC outpatient antibiotic prescribing data and influenza vaccination coverage (exploratory) |
+| [aws-epi-surveillance](https://github.com/Hachievers/aws-epi-surveillance) | Demonstration of a serverless data pipeline for case reports, using simulated data |
 
-- 😊 **Pronouns:** **He/him**
+### Research
 
-- 💡 **Fun fact: I hold a Master’s degree in Mathematics and Statistics from Georgia State University, Atlanta, GA, USA.**
+- Master's thesis: *Precision Forecasting for Mpox Outbreaks: A Rigorous Evaluation of Compartmental and Phenomenological Models Across Error Structures*, Georgia State University, 2025. [doi:10.57709/xssx-vz94](https://doi.org/10.57709/xssx-vz94)
+- Scoping review of influenza forecasting models, *Beni-Suef University Journal of Basic and Applied Sciences*, 2025. [doi:10.1186/s43088-025-00682-2](https://doi.org/10.1186/s43088-025-00682-2)
+- Paper on the 2025 U.S. measles crisis, *Cureus*, 2025. [doi:10.7759/cureus.88196](https://doi.org/10.7759/cureus.88196)
+- Brief report on the resurgence of measles in Texas, *Discover Social Science and Health*, 2026
+- Peer reviewer for journals including *Cureus*, *PLOS ONE* and Frontiers journals
 
-- 🌱 **I’m currently learning more about Advanced AWS services, Cloud Engineering, DevOps automation, GenAI, Python, SQL, PowerBI, and Machine Learning.**
+### Methods and tools
 
-- 💼 **Job interests:** **AWS Solutions Architect,Cloud Engineer, DevOps, Data Analyst.**
-- 📫 **Contact Me:** [adeoyeadekunle608@gmail.com](mailto:adeoyeadekunle608@gmail.com)
-
-
-## 🛠 Skills
- # **Cloud & DevOps:**
-- **AWS Services:** Lambda, S3, EC2, RDS, DynamoDB, VPC, IAM, CloudFormation, API Gateway, CloudWatch, Elastic Beanstalk, Kinesis, QuickSight, SNS, SQS, Step Functions, Athena, Glue, Redshift, SageMaker
-- **DevOps & Automation:** CI/CD pipelines, Docker, Kubernetes, Terraform, Serverless Architecture, Infrastructure as Code (IaC), Automated Deployment, Monitoring & Logging, Cloud Security Best Practices, Version Control (Git)
-- **Data & Analytics:** Python, SQL, Excel, PowerBI, Tableau, Statistical Modeling, Machine Learning  
-- **Programming & Tools:** Java, Git, Docker, Linux  
-
-
-
-
+Epidemic growth models, compartmental (SEIR-type) models, quantile regression and gradient boosting, probabilistic forecast evaluation (weighted interval score, interval coverage), panel regression. Python (NumPy, SciPy, pandas, statsmodels, LightGBM), R, SQL, Git. Some experience with AWS (Lambda, S3, Athena, API Gateway).
