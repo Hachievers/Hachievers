@@ -7,7 +7,7 @@ I work on mathematical and statistical modeling of infectious diseases: short-te
 - B.Sc. Ed. in Mathematics, First Class Honours, Obafemi Awolowo University (Adeyemi College of Education)
 - Contact: [adeoyeadekunle608@gmail.com](mailto:adeoyeadekunle608@gmail.com)
 - ORCID: [0009-0006-6442-2992](https://orcid.org/0009-0006-6442-2992)
-- LinkedIn: [adekunle-adeoye](https://www.linkedin.com/in/adekunle-adeoye/)
+
 
 ### Current work
 
